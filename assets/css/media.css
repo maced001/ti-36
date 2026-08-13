@@ -1,0 +1,60 @@
+/* arquivo responsavel por deixar o site responsivo */
+
+
+@media (max-width: 1025){
+
+
+    h2,h3,h4{
+        font-size: 30px;
+
+
+    }
+
+        main{
+
+            #home .container{
+
+
+                .home-txt{
+                    width: 70%;
+                    padding: 15px;
+
+h1{
+    font-size: 30px;
+    span{
+        font-size: 30px;
+    }
+}
+
+
+                }
+
+        figure{
+            width: 30%;
+
+        }
+
+        img{
+            width: 250px;
+        }
+
+            }
+        }
+
+    #agencias .container{
+        padding:  15px;
+    }
+
+
+    #sobre .container{
+        figure{
+
+
+            width: 30%;
+            img{
+                width: 400px;
+            }
+        }
+    }
+
+}
